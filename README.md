@@ -1,0 +1,1 @@
+# arata-inc-jp.github.io
